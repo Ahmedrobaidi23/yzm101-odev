@@ -24,7 +24,7 @@ BİTİR
 
 ## 3. Akış Şeması (Flowchart)
 
-![Akış Şeması](assets/flowchart.png)
+![Akış Şeması](flowchart.png)
 
 ## 4. Kullanılan Araçlar ve Karşılaşılan Zorluklar
 
